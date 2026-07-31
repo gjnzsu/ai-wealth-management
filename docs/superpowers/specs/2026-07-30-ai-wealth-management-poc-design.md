@@ -31,6 +31,8 @@ The POC must determine whether the following value proposition is credible:
 
 The POC validates three hypotheses:
 
+Before implementation, the team may test these hypotheses using the lower-cost experiments defined in the [POC Assumption Validation Plan](../../validation/2026-07-31-poc-assumption-validation-plan.md). Evidence from that study may result in a Go, Revise, or Stop decision for this Product Design.
+
 ### 2.1 Analytical value
 
 Look-through portfolio analysis reveals risks that are not visible in a conventional asset-allocation dashboard.
